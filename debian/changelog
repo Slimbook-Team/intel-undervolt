@@ -1,3 +1,9 @@
+intel-undervolt (1.7+slimbook1.5) resolute; urgency=medium
+
+  * 26.04 release
+
+ -- Slimbook <dev@slimbook.es>  Wed, 15 Apr 2026 18:22:04 +0200
+
 intel-undervolt (1.7+slimbook1.4) noble; urgency=medium
 
   * Dummy upgrade
